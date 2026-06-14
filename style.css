@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+/*navbar*/
+header{
+    background-color: black;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1.5px solid rgb(0, 108, 112);
+    top: 0;
+    position: sticky;
+    z-index :1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}    
+.menu{
+    display: flex;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 60px;
+}
+.menu ul li a{
+    font-family: "Nunito";
+}
+.menu button{
+    padding: 6px 20px;
+    color:rgb(0, 108, 112);
+    background-color:black;
+    border: 2px solid rgb(0, 108, 112);
+    font-size: 20px;
+    font-family: "Nunito", system-ui;
+    border-radius: 11px;
+}
+.menu button:hover{
+    background-color: rgb(0, 108, 112);
+    color:white;
+    transform: scale(1.03);
+
+}
+.logo h2{
+    color:white;
+    font-size:30px;
+    letter-spacing: 1px;
+    font-family: "Knewave",system-ui, -apple-system;
+}
+.logo h2 .anime{
+    color:rgb(0, 108, 112);
+}
+.menu a{
+    color: white;
+    font-size: 20px;
+}
+.menu a:hover{
+    color: rgb(0, 130, 134);
+    border-bottom: 2px solid rgb(0, 130, 134);
+
+}
+.menu a::after{
+    position: relative;
+}
+
+/* HERO SECTION */
+
+.herosection{
+    height: 100vh;
+    background-image: url(back.png);
+    background-size: cover;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.herocontent{
+    max-width: 500px;
+}
+.herocontent .anime{
+    font-size: 180px;
+    text-shadow: 2px 2px 5px rgb(44, 56, 0);
+    font-family: "Protest Riot";
+    font-style: italic;
+    color:rgb(0, 130, 134);
+    padding-left: 120px;
+}
+.herocontent h2{
+    font-size: 30px;
+    font-family: "Nunito";
+    letter-spacing: 6px;
+    color: white;
+    padding-left: 120px;
+}
+.herocontent h1{
+    font-size: 180px;
+    font-family: "Protest Riot";
+    font-style: italic;
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+    color: white;
+    padding-left: 120px;
+}
+.herocontent h3{
+    font-size: 25px;
+    color:rgb(0, 130, 134);
+    padding-left: 120px;
+}
+.herocontent p{
+    font-size: 30px;
+    font-family: "Nunito";
+    padding-left: 120px;
+    color: #ffffff;
+    width: 550px;
+}
+.herocontent .click{
+    padding-left: 120px;
+    padding-top: 15px;
+    padding-bottom: 70px;
+}
+.herocontent button{
+    font-size: 30px;
+    color: white;
+    font-family: "Nunito";
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    box-shadow: 2px 2px 4px rgb(179, 255, 0);
+    background-color: rgb(0, 130, 134);
+    border-radius: 12px;
+    border: 2px solid rgb(0, 130, 134);
+}
+.herocontent button:hover{
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+h4{
+    color: rgb(197, 219, 0);
+    font-family: "Nunito";
+    font-size: 25px;
+    padding-left: 850px;
+}
+
+/* card section */
+
+.cardsection{
+    height: 100vh;
+    background-image: url(crop.PNG);
+    background-size: cover;
+}
+
+
+    
+    
+
+
+
+
